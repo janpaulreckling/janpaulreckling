@@ -38,6 +38,17 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <a href="https://janpaulreckling.github.io/flowpilot/">Live demo</a> · <a href="https://janpaulreckling.github.io/flowpilot/case-study/">Case study</a> · <a href="https://github.com/janpaulreckling/flowpilot">Code</a>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/janpaulreckling/tableau-design-builder"><img src="img/tableau-design-builder.png" alt="P&amp;L margin review workbook in Tableau Desktop"></a>
+      <h3>tableau-design-builder</h3>
+      <i>Can an executive see where the margin goes without building the dashboard by hand?</i>
+      <p>Turns a validated business CSV into a ready-to-open Tableau workbook: template match, data checks, KPI cards and filter actions.</p>
+      <p><b>8</b> templates, up to <b>4</b> KPI cards and <b>3</b> views per dashboard, <b>416</b> automated tests</p>
+      <p><b>Verified in Tableau Desktop 2026.2</b> (P&amp;L template, checked by the product owner). Revenue <b>$47.54M</b>, gross margin <b>42.8%</b>, recomputed independently in SQLite (synthetic data).</p>
+      <a href="https://github.com/janpaulreckling/tableau-design-builder/blob/main/docs/SHOWCASE.md">Showcase</a> · <a href="https://github.com/janpaulreckling/tableau-design-builder">Code</a>
+    </td>
+  </tr>
 </table>
 
 ### Where to start
