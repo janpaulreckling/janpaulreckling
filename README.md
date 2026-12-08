@@ -14,7 +14,7 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
 <table>
   <tr>
     <td width="25%" valign="top">
-      <a href="https://github.com/janpaulreckling/order-to-cash-sync"><img src="img/o2c.png" alt="Order-to-cash dashboard"></a>
+      <a href="https://github.com/janpaulreckling/order-to-cash-sync"><img src="img/o2c.png" width="100%" alt="Order-to-cash dashboard"></a>
       <h3>order-to-cash-sync</h3>
       <i>Where do orders get stuck between deal and cash?</i>
       <p>Syncs won Salesforce deals into the ERP and writes invoice and payment status back.</p>
@@ -22,7 +22,7 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <a href="https://janpaulreckling.github.io/order-to-cash-sync/dashboard/">Live dashboard</a> · <a href="https://github.com/janpaulreckling/order-to-cash-sync">Code</a>
     </td>
     <td width="25%" valign="top">
-      <a href="https://github.com/janpaulreckling/dealdesk-ai-workbench"><img src="img/dealdesk.png" alt="DealDesk deal panel with waterfall"></a>
+      <a href="https://github.com/janpaulreckling/dealdesk-ai-workbench"><img src="img/dealdesk.png" width="100%" alt="DealDesk deal panel with waterfall"></a>
       <h3>dealdesk-ai-workbench</h3>
       <i>The 15% discount that was really 36.25%: what does a deal cost after the paper is read?</i>
       <p>Reads the order form and partner agreement, reconciles them against the CRM, computes the real discount and routes the approval.</p>
@@ -30,7 +30,7 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <a href="https://janpaulreckling-dealdesk-ai-workbench-app-ybhmeu.streamlit.app/">Live app</a> · <a href="https://janpaulreckling.github.io/dealdesk-ai-workbench/">Live preview</a> · <a href="https://github.com/janpaulreckling/dealdesk-ai-workbench">Code</a>
     </td>
     <td width="25%" valign="top">
-      <a href="https://github.com/janpaulreckling/cash-reconciliation-engine"><img src="img/recon.png" alt="Cash reconciliation app"></a>
+      <a href="https://github.com/janpaulreckling/cash-reconciliation-engine"><img src="img/recon.png" width="100%" alt="Cash reconciliation app"></a>
       <h3>cash-reconciliation-engine</h3>
       <i>Does every payment tie out to an invoice?</i>
       <p>Matches Stripe and bank payments to ERP invoices and shows Accounting only the exceptions.</p>
@@ -38,7 +38,7 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <a href="https://northwind-cash-recon.streamlit.app">Live app</a> · <a href="https://github.com/janpaulreckling/cash-reconciliation-engine">Code</a>
     </td>
     <td width="25%" valign="top">
-      <a href="https://github.com/janpaulreckling/flowpilot"><img src="img/flowpilot.png" alt="FlowPilot decision center"></a>
+      <a href="https://github.com/janpaulreckling/flowpilot"><img src="img/flowpilot.png" width="100%" alt="FlowPilot decision center"></a>
       <h3>FlowPilot</h3>
       <i>Why did activation drop, and should we ship?</i>
       <p>Detects metric drops, explains them with checkable evidence and judges A/B tests.</p>
@@ -47,8 +47,8 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/janpaulreckling/tableau-design-builder"><img src="img/tableau-design-builder.png" alt="P&amp;L margin review workbook in Tableau Desktop"></a>
+    <td width="25%" valign="top">
+      <a href="https://github.com/janpaulreckling/tableau-design-builder"><img src="img/tableau-design-builder.png" width="100%" alt="P&amp;L margin review workbook in Tableau Desktop"></a>
       <h3>tableau-design-builder</h3>
       <i>Can an executive see where the margin goes without building the dashboard by hand?</i>
       <p>Turns a validated business CSV into a ready-to-open Tableau workbook: template match, data checks, KPI cards and filter actions.</p>
@@ -56,8 +56,8 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <p><b>Verified in Tableau Desktop 2026.2</b> (P&amp;L template, checked by the product owner). Revenue <b>$47.54M</b>, gross margin <b>42.8%</b>, recomputed independently in SQLite (synthetic data).</p>
       <a href="https://github.com/janpaulreckling/tableau-design-builder/blob/main/docs/SHOWCASE.md">Showcase</a> · <a href="https://github.com/janpaulreckling/tableau-design-builder">Code</a>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/janpaulreckling/sql-revenue-retention"><img src="img/sql-retention.png" alt="Retention and revenue leakage dashboard"></a>
+    <td width="25%" valign="top">
+      <a href="https://github.com/janpaulreckling/sql-revenue-retention"><img src="img/sql-retention.png" width="100%" alt="Retention and revenue leakage dashboard"></a>
       <h3>sql-revenue-retention</h3>
       <i>Where does a subscription business lose revenue?</i>
       <p>Cohort retention, churn drivers and revenue leakage in pure SQL (DuckDB), with an interactive dashboard and your-own-data mode.</p>
@@ -65,8 +65,8 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <p><b>8.3%</b> of FY2025 list revenue leaks, about <b>$148K</b> a year recoverable (synthetic data)</p>
       <a href="https://janpaulreckling.github.io/sql-revenue-retention/">Live dashboard</a> · <a href="https://github.com/janpaulreckling/sql-revenue-retention/blob/main/reports/executive_summary.md">Executive Summary</a> · <a href="https://github.com/janpaulreckling/sql-revenue-retention">Code</a>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/janpaulreckling/ai-product-feedback-engine"><img src="img/ai-feedback-engine.png" alt="AI product feedback triage and priority simulator dashboard"></a>
+    <td width="25%" valign="top">
+      <a href="https://github.com/janpaulreckling/ai-product-feedback-engine"><img src="img/ai-feedback-engine.png" width="100%" alt="AI product feedback triage and priority simulator dashboard"></a>
       <h3>ai-product-feedback-engine</h3>
       <i>Which customer complaint is costing the most ARR, and would a different priority weight change the roadmap?</i>
       <p>LLM triage of tickets, reviews, NPS and exit surveys, checked against a gold-standard set, then joined to product events and subscriptions in DuckDB to rank issues by ARR at risk.</p>
@@ -74,6 +74,7 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <p>Top issue by score: double charge, <b>$8,484</b> ARR impact. Measured with the keyword-rule baseline; live LLM metrics are not yet reported.</p>
       <a href="https://janpaulreckling.github.io/ai-product-feedback-engine/">Live Dashboard</a> · <a href="https://github.com/janpaulreckling/ai-product-feedback-engine">Code</a>
     </td>
+    <td width="25%" valign="top"></td>
   </tr>
 </table>
 
