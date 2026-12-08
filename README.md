@@ -9,7 +9,7 @@
   <a href="mailto:recklingjan@gmail.com"><b>recklingjan@gmail.com</b></a>
 </p>
 
-My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor retailer, from a won deal to cash in the bank. Those projects run against real systems: a Salesforce org, an ERP, and payment and bank test data. A third project moves to product analytics on synthetic data, and a SQL case study applies the same idea to subscription retention. Every result below is measured on the project's own data.
+My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor retailer, from deal approval to cash in the bank. Those projects run against real systems: a Salesforce org, an ERP, and payment and bank test data. A deal desk tool checks the discount before signature, another project moves to product analytics on synthetic data, and a SQL case study applies the same idea to subscription retention. Every result below is measured on the project's own data.
 
 <table>
   <tr>
@@ -22,11 +22,11 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <a href="https://janpaulreckling.github.io/order-to-cash-sync/dashboard/">Live dashboard</a> · <a href="https://github.com/janpaulreckling/order-to-cash-sync">Code</a>
     </td>
     <td width="25%" valign="top">
-      <a href="https://github.com/janpaulreckling/dealdesk-ai-workbench"><img src="img/dealdesk.png" width="100%" alt="DealDesk deal panel with waterfall"></a>
+      <a href="https://github.com/janpaulreckling/dealdesk-ai-workbench"><img src="img/dealdesk.png" width="100%" alt="DealDesk try-it view with metric cards and concession waterfall"></a>
       <h3>dealdesk-ai-workbench</h3>
-      <i>The 15% discount that was really 36.25%: what does a deal cost after the paper is read?</i>
-      <p>Reads the order form and partner agreement, reconciles them against the CRM, computes the real discount and routes the approval.</p>
-      <p><b>36.25%</b> effective discount behind a 15% headline, <b>221</b> automated tests (synthetic data)</p>
+      <i>What does a 15% deal really cost?</i>
+      <p>Reconciles order forms against the CRM, catches hidden free months and routes Finance and Legal approvals.</p>
+      <p><b>36.25%</b> effective discount behind a 15% headline (synthetic data)</p>
       <a href="https://janpaulreckling-dealdesk-ai-workbench-app-ybhmeu.streamlit.app/">Live app</a> · <a href="https://janpaulreckling.github.io/dealdesk-ai-workbench/">Live preview</a> · <a href="https://github.com/janpaulreckling/dealdesk-ai-workbench">Code</a>
     </td>
     <td width="25%" valign="top">
