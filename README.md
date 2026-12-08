@@ -13,7 +13,7 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <a href="https://github.com/janpaulreckling/order-to-cash-sync"><img src="img/o2c.png" alt="Order-to-cash dashboard"></a>
       <h3>order-to-cash-sync</h3>
       <i>Where do orders get stuck between deal and cash?</i>
@@ -21,7 +21,15 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <p><b>137</b> deals synced, <b>0</b> duplicate orders</p>
       <a href="https://janpaulreckling.github.io/order-to-cash-sync/dashboard/">Live dashboard</a> · <a href="https://github.com/janpaulreckling/order-to-cash-sync">Code</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
+      <a href="https://github.com/janpaulreckling/dealdesk-ai-workbench"><img src="img/dealdesk.png" alt="DealDesk deal panel with waterfall"></a>
+      <h3>dealdesk-ai-workbench</h3>
+      <i>The 15% discount that was really 36.25%: what does a deal cost after the paper is read?</i>
+      <p>Reads the order form and partner agreement, reconciles them against the CRM, computes the real discount and routes the approval.</p>
+      <p><b>36.25%</b> effective discount behind a 15% headline, <b>221</b> automated tests (synthetic data)</p>
+      <a href="https://janpaulreckling-dealdesk-ai-workbench-app-ybhmeu.streamlit.app/">Live app</a> · <a href="https://janpaulreckling.github.io/dealdesk-ai-workbench/">Live preview</a> · <a href="https://github.com/janpaulreckling/dealdesk-ai-workbench">Code</a>
+    </td>
+    <td width="25%" valign="top">
       <a href="https://github.com/janpaulreckling/cash-reconciliation-engine"><img src="img/recon.png" alt="Cash reconciliation app"></a>
       <h3>cash-reconciliation-engine</h3>
       <i>Does every payment tie out to an invoice?</i>
@@ -29,7 +37,7 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <p><b>76%</b> matched automatically, <b>0</b> wrong matches</p>
       <a href="https://northwind-cash-recon.streamlit.app">Live app</a> · <a href="https://github.com/janpaulreckling/cash-reconciliation-engine">Code</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <a href="https://github.com/janpaulreckling/flowpilot"><img src="img/flowpilot.png" alt="FlowPilot decision center"></a>
       <h3>FlowPilot</h3>
       <i>Why did activation drop, and should we ship?</i>
