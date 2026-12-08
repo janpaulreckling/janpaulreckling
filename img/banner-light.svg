@@ -9,16 +9,16 @@
     <rect x="744" y="70" width="400" height="60" rx="12" fill="#e8f0fb"/>
     <circle cx="776" cy="100" r="15" fill="#2a78d6"/>
     <text x="776" y="105" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1</text>
-    <text x="804" y="97" font-size="18" font-weight="650" fill="#0b0b0b">Won deal → paid invoice</text>
-    <text x="804" y="118" font-size="13.5" fill="#52514e">Salesforce · ERP · sync rules</text>
+    <text x="804" y="97" font-size="18" font-weight="650" fill="#0b0b0b">Deal → approved terms</text>
+    <text x="804" y="118" font-size="13.5" fill="#52514e">CRM · order form · approval tiers</text>
     <rect x="744" y="142" width="400" height="60" rx="12" fill="#e8f0fb"/>
     <circle cx="776" cy="172" r="15" fill="#2a78d6"/>
     <text x="776" y="177" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">2</text>
-    <text x="804" y="169" font-size="18" font-weight="650" fill="#0b0b0b">Payment → closed books</text>
-    <text x="804" y="190" font-size="13.5" fill="#52514e">Stripe · bank data · matching</text>
+    <text x="804" y="169" font-size="18" font-weight="650" fill="#0b0b0b">Won deal → paid invoice</text>
+    <text x="804" y="190" font-size="13.5" fill="#52514e">Salesforce · ERP · sync rules</text>
     <rect x="744" y="214" width="400" height="60" rx="12" fill="#e8f0fb"/>
     <circle cx="776" cy="244" r="15" fill="#2a78d6"/>
     <text x="776" y="249" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">3</text>
-    <text x="804" y="241" font-size="18" font-weight="650" fill="#0b0b0b">Metric drop → decision</text>
-    <text x="804" y="262" font-size="13.5" fill="#52514e">Product analytics · A/B tests</text>
+    <text x="804" y="241" font-size="18" font-weight="650" fill="#0b0b0b">Payment → closed books</text>
+    <text x="804" y="262" font-size="13.5" fill="#52514e">Stripe · bank data · matching</text>
 </svg>
