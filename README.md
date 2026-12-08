@@ -57,6 +57,15 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <p><b>8.3%</b> of FY2025 list revenue leaks, about <b>$148K</b> a year recoverable (synthetic data)</p>
       <a href="https://janpaulreckling.github.io/sql-revenue-retention/">Live dashboard</a> · <a href="https://github.com/janpaulreckling/sql-revenue-retention/blob/main/reports/executive_summary.md">Executive Summary</a> · <a href="https://github.com/janpaulreckling/sql-revenue-retention">Code</a>
     </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/janpaulreckling/ai-product-feedback-engine"><img src="img/ai-feedback-engine.png" alt="AI product feedback triage and priority simulator dashboard"></a>
+      <h3>ai-product-feedback-engine</h3>
+      <i>Which customer complaint is costing the most ARR, and would a different priority weight change the roadmap?</i>
+      <p>LLM triage of tickets, reviews, NPS and exit surveys, checked against a gold-standard set, then joined to product events and subscriptions in DuckDB to rank issues by ARR at risk.</p>
+      <p><b>404</b> feedback items triaged into <b>12</b> ranked issues, <b>44</b> automated tests, and a live priority-weight simulator (synthetic data)</p>
+      <p>Top issue by score: double charge, <b>$8,484</b> ARR impact. Measured with the keyword-rule baseline; live LLM metrics are not yet reported.</p>
+      <a href="https://janpaulreckling.github.io/ai-product-feedback-engine/">Live Dashboard</a> · <a href="https://github.com/janpaulreckling/ai-product-feedback-engine">Code</a>
+    </td>
   </tr>
 </table>
 
