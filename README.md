@@ -53,8 +53,9 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <h3>sql-revenue-retention</h3>
       <i>Where does a subscription business lose revenue?</i>
       <p>Cohort retention, churn drivers and revenue leakage in pure SQL (DuckDB), with an interactive dashboard and your-own-data mode.</p>
+      <p><b>6 SQL modules, 18 automated validation checks, interactive HTML simulator, and <code>--data-dir</code> custom CSV mode.</b></p>
       <p><b>8.3%</b> of FY2025 list revenue leaks, about <b>$148K</b> a year recoverable (synthetic data)</p>
-      <a href="https://github.com/janpaulreckling/sql-revenue-retention">Code</a>
+      <a href="https://github.com/janpaulreckling/sql-revenue-retention/blob/main/reports/executive_summary.md">Executive Summary</a> · <a href="https://github.com/janpaulreckling/sql-revenue-retention">Code</a>
     </td>
   </tr>
 </table>
