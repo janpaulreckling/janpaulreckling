@@ -9,7 +9,7 @@
   <a href="mailto:recklingjan@gmail.com"><b>recklingjan@gmail.com</b></a>
 </p>
 
-My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor retailer, from a won deal to cash in the bank. Those projects run against real systems: a Salesforce org, an ERP, and payment and bank test data. A third project moves to product analytics on synthetic data. Every result below is measured on the project's own data.
+My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor retailer, from a won deal to cash in the bank. Those projects run against real systems: a Salesforce org, an ERP, and payment and bank test data. A third project moves to product analytics on synthetic data, and a SQL case study applies the same idea to subscription retention. Every result below is measured on the project's own data.
 
 <table>
   <tr>
@@ -47,6 +47,14 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <p><b>8</b> templates, up to <b>4</b> KPI cards and <b>3</b> views per dashboard, <b>416</b> automated tests</p>
       <p><b>Verified in Tableau Desktop 2026.2</b> (P&amp;L template, checked by the product owner). Revenue <b>$47.54M</b>, gross margin <b>42.8%</b>, recomputed independently in SQLite (synthetic data).</p>
       <a href="https://github.com/janpaulreckling/tableau-design-builder/blob/main/docs/SHOWCASE.md">Showcase</a> · <a href="https://github.com/janpaulreckling/tableau-design-builder">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/janpaulreckling/sql-revenue-retention"><img src="img/sql-retention.png" alt="Retention and revenue leakage dashboard"></a>
+      <h3>sql-revenue-retention</h3>
+      <i>Where does a subscription business lose revenue?</i>
+      <p>Cohort retention, churn drivers and revenue leakage in pure SQL (DuckDB), with an interactive dashboard and your-own-data mode.</p>
+      <p><b>8.3%</b> of FY2025 list revenue leaks, about <b>$148K</b> a year recoverable (synthetic data)</p>
+      <a href="https://github.com/janpaulreckling/sql-revenue-retention">Code</a>
     </td>
   </tr>
 </table>
