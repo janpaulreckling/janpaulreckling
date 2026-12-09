@@ -74,7 +74,14 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <p>Top issue by score: double charge, <b>$8,484</b> ARR impact. Measured with the keyword-rule baseline; live LLM metrics are not yet reported.</p>
       <a href="https://janpaulreckling.github.io/ai-product-feedback-engine/">Live Dashboard</a> · <a href="https://github.com/janpaulreckling/ai-product-feedback-engine">Code</a>
     </td>
-    <td width="25%" valign="top"></td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/janpaulreckling/ai-intake-automation"><img src="img/ai-intake.png" width="100%" alt="AI intake and 3-way match demo overview"></a>
+      <h3>ai-intake-automation</h3>
+      <i>Does this invoice actually match the PO and receipt?</i>
+      <p>Reads vendor invoices into structured fields, runs a deterministic 3-way match against the PO and goods receipt, and sends every exception to review with a root-cause code.</p>
+      <p><b>30%</b> auto-approved, <b>7</b> exceptions with a cause, <b>84</b> offline tests (synthetic data)</p>
+      <a href="https://janpaulreckling.github.io/ai-intake-automation/">Live demo</a> · <a href="https://github.com/janpaulreckling/ai-intake-automation">Code</a>
+    </td>
   </tr>
 </table>
 
