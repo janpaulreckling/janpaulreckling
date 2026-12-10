@@ -79,7 +79,7 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <h3>ai-intake-automation</h3>
       <i>Does this invoice actually match the PO and receipt?</i>
       <p>Reads vendor invoices into structured fields, runs a deterministic 3-way match against the PO and goods receipt, and sends every exception to review with a root-cause code.</p>
-      <p><b>30%</b> auto-approved, <b>7</b> exceptions with a cause, <b>84</b> offline tests (synthetic data)</p>
+      <p><b>10/10</b> live Gemini extractions, decisions match the offline reference, <b>103</b> passing tests (synthetic data)</p>
       <a href="https://janpaulreckling.github.io/ai-intake-automation/">Live demo</a> · <a href="https://github.com/janpaulreckling/ai-intake-automation">Code</a>
     </td>
   </tr>
