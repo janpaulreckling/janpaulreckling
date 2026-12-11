@@ -92,7 +92,14 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <p><b>6 of 6</b> planted errors caught, <b>0</b> false positives in a live Gemini run (3 synthetic clients), <b>77</b> offline tests in CI</p>
       <a href="https://github.com/janpaulreckling/strata-report-qa">Code</a> · <a href="https://janpaulreckling.github.io/summary/strata-report-qa.html">Executive summary</a>
     </td>
-    <td width="25%" valign="top"></td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/janpaulreckling/franchise-campaign-auditor"><img src="img/franchise-campaign-auditor.png" width="100%" alt="Franchise Campaign Auditor dashboard in light mode: KPI cards, takeaway and audit flags"></a>
+      <h3>franchise-campaign-auditor</h3>
+      <i>Which franchise location is quietly burning budget or losing its call tracking?</i>
+      <p>Audits per-location paid media across three franchise brands: budget pacing, call tracking, UTM tags, geo radius and week-over-week anomalies, with a Streamlit dashboard and an Excel tracker.</p>
+      <p><b>12</b> of 12 planted issues found, <b>0</b> false positives across 3 brands and 45 locations (synthetic data)</p>
+      <a href="https://gridscale-franchise-auditor.streamlit.app/">Live dashboard</a> · <a href="https://github.com/janpaulreckling/franchise-campaign-auditor#executive-summary">Executive summary</a> · <a href="https://github.com/janpaulreckling/franchise-campaign-auditor">Code</a>
+    </td>
     <td width="25%" valign="top"></td>
     <td width="25%" valign="top"></td>
   </tr>
