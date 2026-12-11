@@ -90,7 +90,7 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <i>Is the AI-drafted client report actually right?</i>
       <p>Deterministic checks recompute every metric in an AI-drafted weekly client report and classify each claim as supported, contradicted, or needs human review. The corrected draft stays behind a human approval gate.</p>
       <p><b>6 of 6</b> planted errors caught, <b>0</b> false positives in a live Gemini run (3 synthetic clients), <b>77</b> offline tests in CI</p>
-      <a href="https://github.com/janpaulreckling/strata-report-qa">Code</a>
+      <a href="https://github.com/janpaulreckling/strata-report-qa">Code</a> · <a href="https://janpaulreckling.github.io/summary/strata-report-qa.html">Executive summary</a>
     </td>
     <td width="25%" valign="top"></td>
     <td width="25%" valign="top"></td>
