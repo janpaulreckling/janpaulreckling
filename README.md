@@ -84,13 +84,17 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
     </td>
   </tr>
   <tr>
-    <td colspan="4" valign="top">
-      <a href="https://github.com/janpaulreckling/strata-report-qa"><b>strata-report-qa</b></a>
+    <td width="25%" valign="top">
+      <a href="https://github.com/janpaulreckling/strata-report-qa"><img src="img/strata-report-qa.png" width="100%" alt="Campaign report QA: claims checked against recomputed metrics"></a>
+      <h3>strata-report-qa</h3>
       <i>Is the AI-drafted client report actually right?</i>
-      <p>Deterministic checks recompute every metric in an AI-drafted weekly client report and classify each claim as supported, contradicted, or needs human review. The corrected draft stays behind a human approval gate. The LLM only extracts claims, the numbers come from code.</p>
-      <p><b>6 of 6</b> planted errors caught and <b>0</b> false positives in a live Gemini run (3 synthetic clients), <b>77</b> offline tests in CI</p>
+      <p>Deterministic checks recompute every metric in an AI-drafted weekly client report and classify each claim as supported, contradicted, or needs human review. The corrected draft stays behind a human approval gate.</p>
+      <p><b>6 of 6</b> planted errors caught, <b>0</b> false positives in a live Gemini run (3 synthetic clients), <b>77</b> offline tests in CI</p>
       <a href="https://github.com/janpaulreckling/strata-report-qa">Code</a>
     </td>
+    <td width="25%" valign="top"></td>
+    <td width="25%" valign="top"></td>
+    <td width="25%" valign="top"></td>
   </tr>
 </table>
 
