@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://janpaulreckling.github.io"><b>Portfolio</b></a> ·
   <a href="https://www.linkedin.com/in/janpaulreckling/"><b>LinkedIn</b></a> ·
-  <a href="mailto:jan.reckling@icloud.com"><b>jan.reckling@icloud.com</b></a>
+  <a href="mailto:hh64yn6pf2@privaterelay.appleid.com"><b>hh64yn6pf2@privaterelay.appleid.com</b></a>
 </p>
 
 My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor retailer, from deal approval to cash in the bank. Those projects run against real systems: a Salesforce org, an ERP, and payment and bank test data. A deal desk tool checks the discount before signature, another project moves to product analytics on synthetic data, and a SQL case study applies the same idea to subscription retention. Every result below is measured on the project's own data.
@@ -79,7 +79,7 @@ My portfolio follows one fictional company, **Northwind Outfitters**, an outdoor
       <h3>ai-intake-automation</h3>
       <i>Does this invoice actually match the PO and receipt?</i>
       <p>Reads vendor invoices into structured fields, runs a deterministic 3-way match against the PO and goods receipt, and sends every exception to review with a root-cause code.</p>
-      <p><b>10/10</b> live Gemini extractions, decisions match the offline reference, <b>103</b> passing tests (synthetic data)</p>
+      <p><b>10/10</b> live Gemini extractions, decisions match the offline reference, <b>110</b> passing tests (synthetic data)</p>
       <a href="https://janpaulreckling.github.io/ai-intake-automation/">Live demo</a> · <a href="https://github.com/janpaulreckling/ai-intake-automation">Code</a>
     </td>
   </tr>
